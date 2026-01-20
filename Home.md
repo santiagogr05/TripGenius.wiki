@@ -54,6 +54,8 @@ This section contains links to the weekly progress reports (Weeklies), where dec
 * [Weekly – 16/02/2026](https://github.com/santiagogr05/TripGenius/wiki/Weekly-%E2%80%93-16-02-2026)
 
 ---
+📌 **Mockups Page:**
+* [Mockups – Trip Genius](https://github.com/santiagogr05/TripGenius/wiki/Mockups)
 
 ## 📎 Notes
 
