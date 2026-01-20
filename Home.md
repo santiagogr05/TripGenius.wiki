@@ -47,11 +47,11 @@ The main goal of the project is to reduce the complexity of travel planning by c
 
 This section contains links to the weekly progress reports (Weeklies), where decisions, progress, and challenges are documented.
 
-* [[Weekly – 19/01/2026](https://chatgpt.com/c/weekly-19-01-2026.md)](./weekly-19-01-2026.md)
-* [[Weekly – 26/01/2026](https://chatgpt.com/c/weekly-26-01-2026.md)](./weekly-26-01-2026.md)
-* [[Weekly – 02/02/2026](https://chatgpt.com/c/weekly-02-02-2026.md)](./weekly-02-02-2026.md)
-* [[Weekly – 09/02/2026](https://chatgpt.com/c/weekly-09-02-2026.md)](./weekly-09-02-2026.md)
-* [[Weekly – 16/02/2026](https://chatgpt.com/c/weekly-16-02-2026.md)](./weekly-16-02-2026.md)
+* [[Weekly – 19/01/2026](https://github.com/santiagogr05/TripGenius/Weekly – 19/01/2026)
+* [[Weekly – 26/01/2026](https://github.com/santiagogr05/TripGenius/Weekly – 26/01/2026)
+* [[Weekly – 02/02/2026](https://github.com/santiagogr05/TripGenius/Weekly – 02/02/2026)
+* [[Weekly – 09/02/2026](https://github.com/santiagogr05/TripGenius/Weekly – 09/02/2026)
+* [[Weekly – 16/02/2026](https://github.com/santiagogr05/TripGenius/Weekly – 16/02/2026)
 
 ---
 
