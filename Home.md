@@ -47,11 +47,11 @@ The main goal of the project is to reduce the complexity of travel planning by c
 
 This section contains links to the weekly progress reports (Weeklies), where decisions, progress, and challenges are documented.
 
-* [[Weekly – 19/01/2026](https://github.com/santiagogr05/TripGenius/Weekly – 19/01/2026)
-* [[Weekly – 26/01/2026](https://github.com/santiagogr05/TripGenius/Weekly – 26/01/2026)
-* [[Weekly – 02/02/2026](https://github.com/santiagogr05/TripGenius/Weekly – 02/02/2026)
-* [[Weekly – 09/02/2026](https://github.com/santiagogr05/TripGenius/Weekly – 09/02/2026)
-* [[Weekly – 16/02/2026](https://github.com/santiagogr05/TripGenius/Weekly – 16/02/2026)
+* [Weekly – 19/01/2026](https://github.com/santiagogr05/TripGenius/wiki/Weekly-%E2%80%93-19-01-2026)
+* [Weekly – 26/01/2026](https://github.com/santiagogr05/TripGenius/wiki/Weekly-%E2%80%93-26-01-2026)
+* [Weekly – 02/02/2026](https://github.com/santiagogr05/TripGenius/wiki/Weekly-%E2%80%93-02-02-2026)
+* [Weekly – 09/02/2026](https://github.com/santiagogr05/TripGenius/wiki/Weekly-%E2%80%93-09-02-2026)
+* [Weekly – 16/02/2026](https://github.com/santiagogr05/TripGenius/wiki/Weekly-%E2%80%93-16-02-2026)
 
 ---
 
