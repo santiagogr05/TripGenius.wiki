@@ -56,6 +56,8 @@ This section contains links to the weekly progress reports (Weeklies), where dec
 ---
 📌 **Mockups Page:**
 * [Mockups – Trip Genius](https://github.com/santiagogr05/TripGenius/wiki/Mockups)
+📌 **Mockups DB:**
+* [MockupsDB – Trip Genius](https://github.com/santiagogr05/TripGenius/wiki/MockupsDB)
 
 ## 📎 Notes
 
